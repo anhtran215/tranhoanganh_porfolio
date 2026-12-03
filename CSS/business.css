@@ -1,0 +1,43 @@
+main{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+    display: grid;
+    grid-template-columns: repeat(2, 400px);
+    gap: 30px 100px; 
+}
+
+.card{
+    background-color: #95caea;
+    color: #0347a5;
+    border-radius: 10px;
+    padding: 20px;
+    height: 200px;
+    width: 400px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.card:nth-child(even) {
+    transform: translateY(100px);
+}
+
+.min_tilte{
+    text-align: center;
+}
+
+.card:hover {
+  background: linear-gradient(to right, #95caea, #0346a5);
+  color: white;
+}
+
+.info p{
+    background-color: #c8d1d9;
+    padding: 15px 30px;
+    border-radius: 15px;
+    text-align: center;
+}
